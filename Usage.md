@@ -17,12 +17,15 @@ Python example (code block using indentation):
 
 ## Checklist
 
-- [x] Created Wiki
-- [x] Added second page
-- [ ] Add more documentation later
+- [x] Created Wiki  
+- [x] Added second page  
+- [ ] Add more documentation later  
+
+---
 
 ## Related Materials
 
-- GitHub Pages
-- Markdown Guide
-- Issues Guide
+- https://pages.github.com/ (GitHub Pages)
+- https://www.markdownguide.org/ (Markdown Guide)
+- https://guides.github.com/features/issues/ (Issues Guide)
+
